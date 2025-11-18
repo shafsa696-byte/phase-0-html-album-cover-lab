@@ -1,4 +1,4 @@
-<!-- FRONT -->
+<div class="album-front"
 
 PHARRELL WILLIAMS
 
